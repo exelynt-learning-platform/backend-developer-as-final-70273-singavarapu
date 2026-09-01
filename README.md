@@ -55,3 +55,8 @@ Run the tests:
 
 ```powershell
 .\mvnw.cmd clean test
+
+
+## Assignment Submission
+
+This project was developed as part of the Exelynt Backend Developer Assignment.
