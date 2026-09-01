@@ -60,4 +60,20 @@ class ReservationServiceTest {
                 )
         );
     }
+
+    @Test
+    void reservationNotFoundThrowsException() {
+
+        when(reservationRepository.findById(999L))
+                .thenReturn(Optional.empty());
+
+        assertThrows(
+                RuntimeException.class,
+                () -> reservationService.getReservationById(
+                        999L,
+                        "user",
+                        false
+                )
+        );
+    }
 }
